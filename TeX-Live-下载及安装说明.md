@@ -24,8 +24,8 @@ https://mirrors.tuna.tsinghua.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg
 https://mirrors.ustc.edu.cn/CTAN/systems/mac/mactex/MacTeX.pkg
 关于在 Mac 电脑上使用 MacTeX，你可能会希望阅读以下文章
 
-Mac OS X 下的中文配置
-Mac OS X 下如何使用常见的中文模板
+* [Mac OS X 下的中文配置](https://liam.page/2014/11/02/latex-mactex-chinese-support/)
+* [Mac OS X 下如何使用常见的中文模板](https://liam.page/2015/04/14/using-chinese-templates-in-mactex/)
 # Windows 和 *nix 用户
 TeX Live 的当前版本是 2019，你可以从官方站点下载它们的安装包。点击下列链接，将会「自动选择」距离你最近的镜像下载。
 
