@@ -42,5 +42,5 @@ Windows 用户右键单击 install-tl-advanced.bat，以管理员权限执行；
 这里有
 
 针对 TeX Live 2014 撰写的图文教程，但 TeX Live 的安装过程没有变化，故仍可参考（注意，文中提到「但最后两个例外」是不对的，除了安装位置，所有选项都应保留默认）；
-针对 TeX Live 2014 撰写的另一个图文视频教程，基于同样的理由，可以参考。
+* 针对 TeX Live 2014 撰写的另一个[图文视频教程](http://www.latexstudio.net/archives/2574.html)，基于同样的理由，可以参考。
 * 王昭礼等针对 TeX Live 2017 制作的[小白安装入门视频教程](http://www.latexstudio.net/archives/12221.html)，也可参考。
